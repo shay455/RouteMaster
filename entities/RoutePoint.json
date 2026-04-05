@@ -1,0 +1,37 @@
+{
+  "name": "RoutePoint",
+  "type": "object",
+  "properties": {
+    "route_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e1\u05dc\u05d5\u05dc"
+    },
+    "lat": {
+      "type": "number",
+      "description": "\u05e7\u05d5 \u05e8\u05d5\u05d7\u05d1"
+    },
+    "lng": {
+      "type": "number",
+      "description": "\u05e7\u05d5 \u05d0\u05d5\u05e8\u05da"
+    },
+    "timestamp": {
+      "type": "number",
+      "description": "\u05d7\u05d5\u05ea\u05de\u05ea \u05d6\u05de\u05df"
+    },
+    "accuracy": {
+      "type": "number",
+      "description": "\u05d3\u05d9\u05d5\u05e7 \u05d4-GPS \u05d1\u05de\u05d8\u05e8\u05d9\u05dd"
+    },
+    "is_important": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05e0\u05e7\u05d5\u05d3\u05d4 \u05d7\u05e9\u05d5\u05d1\u05d4"
+    }
+  },
+  "required": [
+    "route_id",
+    "lat",
+    "lng",
+    "timestamp"
+  ]
+}
